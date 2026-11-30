@@ -16,7 +16,6 @@ public class Ejercicio02_SerieNumerica1 {
             numerador++;
             denominador++;
         }while(contCiclo <= 6);
-        
     }
 }
 /***
